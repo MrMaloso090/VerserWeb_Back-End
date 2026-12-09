@@ -107,7 +107,7 @@ ___registro_de_control_ingresos_logisticos):
 
 
 CREEAR_USUARIO(
-    'CALIDAD (David)',
+    'CALIDAD (Sandra)',
     0,
     1,
     1,
